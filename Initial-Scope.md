@@ -37,7 +37,7 @@ This app will have primarily 3 user roles - Regular, Resource Manager and Admini
 - Such a user will be created by default when an application is installed for the first time
 
 
-*All the above are covered in the basic list of features which the application will have. There are few advanced features too which will be developed later:
+* All the above are covered in the basic list of features which the application will have. There are few advanced features too which will be developed later:
 
 - User will not have to register and will be able to login with their Google Account associated with the organization, that is, with a set of allowed domains
 - User will be able to view the calendars of other people, though, only in terms of whether they are free without divulging any more details about the meetings of other users
