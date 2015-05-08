@@ -1,12 +1,6 @@
-# Overview: 
->This document talks about the scope of Room Planner App.
+This page talks about the scope of Room Planner App.
 
-# Description:
->This app will have primarily 3 user roles - Regular, Resource Manager and Administrator. Below is the list of actions and capabilities each user has:
-
-Overview: This document talks about the scope of Room Planner App.
-
-Description: This app will have primarily 3 user roles - Regular, Resource Manager and Administrator. Below is the list of actions and capabilities each user has:
+This app will have primarily 3 user roles - Regular, Resource Manager and Administrator. Below is the list of actions and capabilities each user has:
 
 ###Regular User
 
